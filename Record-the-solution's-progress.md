@@ -7,6 +7,7 @@ Team members:
 * Gabor Ovidiu
 
 14.10.2023 - first meeting, we created a list of 3 projects that we would like
+
 19.10.2023 - we chose our project
 28.10.2023 - generated ideas for the project and selected third-party libraries. (Strătianu Bianca and Gabor Ovidiu)
 04.11.2023 - we divided the tasks, with Gabor Ovidiu handling the frontend and Strătianu Bianca managing the backend.
